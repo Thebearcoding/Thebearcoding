@@ -15,7 +15,9 @@
 
 <img align="right" width="76" src="./assets/bear.png" alt="athebear" />
 
-嗨，我是 **熊昕然（Xinran Xiong）**，也叫 **athebear**，在北京航空航天大学读书，平时喜欢摄影。我研究多模态模型，也在从零写一个 Coding Agent。最近在调试两个问题，模型怎样少读几次同一份文件，又怎样在任务中断后接着做？
+嗨，我是 **熊昕然（Xinran Xiong）**，也叫 **athebear**，在北京航空航天大学读书，平时喜欢摄影。
+
+我研究多模态推理，最近和 [wu-jintao](https://github.com/wu-jintao) 一起在昇腾 A3 上优化 [MiniMax-H3 的 4K 图像生成](https://github.com/wu-jintao/MiniMax-H3-Ascend-Optimization)。我把排队的提示词[合成一批送进编码器](https://github.com/vllm-project/vllm-omni/pull/12456)，编码 5 条提示词的时间从 **413 毫秒降到了 125 毫秒**。
 
 <table>
 <tr>
@@ -53,13 +55,13 @@
 
 <sub>★ 为上游仓库在 2026 年 12 月 19 日的 Star 数。</sub>
 
-### 🛠️ 正在做
+### 🛠️ 传一张 4K 图要多久？
 
-我在参考 BaoCode 和 DeepSeek Harness 的设计，从模型循环、工具协议写到上下文管理、权限与取消、会话恢复。下面是一个 Agent 逐步读完这份简介的过程。
-
-<a href="https://athebear.com/notes/agent-eng-roadmap/"><img src="./assets/hero.svg" alt="Athebear 的 Agent 终端动画" width="100%" /></a>
+一张 4096 × 4096 的 8 位 RGB 图像占 48 MiB。原来，生成进程每传一张图都要申请和释放共享内存。我在 [vLLM-Omni #12455](https://github.com/vllm-project/vllm-omni/pull/12455) 里让它循环复用一组缓冲区。在 ARM64 Linux 单机测试中，每帧的进程间往返耗时从 **36.42 毫秒降到了 2.88 毫秒**。
 
 ### 🔬 读 Agent Harness
+
+<a href="https://athebear.com/notes/agent-eng-roadmap/"><img src="./assets/hero.svg" alt="Athebear 的 Agent 终端动画" width="100%" /></a>
 
 我把 [learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) 的 17 课逐一跑了一遍。读代码时觉得理所当然的事，换成真实请求有时就变了。
 
