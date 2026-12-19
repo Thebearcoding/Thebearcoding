@@ -1,21 +1,21 @@
-<img align="right" src="./assets/bear.png" width="82" alt="athebear" />
+# 熊昕然 · Xinran Xiong
 
-# 熊昕然 · Xinran Xiong
+<img align="right" src="./assets/bear.png" width="58" alt="athebear" />
 
-我是 **athebear**，在北京航空航天大学读书。我研究多模态模型，也在从零写一个 Coding Agent，最近在做工具调用、上下文管理和会话恢复。平时喜欢摄影。
+我是 **athebear**，在北京航空航天大学读书，喜欢摄影。我研究多模态模型，也在从零写一个 Coding Agent，最近在做工具调用、上下文管理和会话恢复。
 
 [个人主页](https://athebear.com/homepage/)　·　[研究笔记](https://athebear.com/notes/)　·　[互动课程](https://athebear.com/teaching/)　·　[博客](https://athebear.com/)
 
 ## 开源贡献
 
-| 上游仓库 | 我的改动 | Pull request |
-| --- | --- | --- |
-| **[WeKnora](https://github.com/Tencent/WeKnora)**<br><sub>Tencent · ★ 39.7k</sub> | 修复客户端漏掉默认 SSE 消息和错误提示的问题 | 已合并 [#4956](https://github.com/Tencent/WeKnora/pull/4956) |
-| **[openfilm](https://github.com/openfilm/openfilm)**<br><sub>openfilm · ★ 10.9k</sub> | 修正 WAV 配音时长，解决同名素材覆盖和链接目录离线后丢失素材的问题 | 已合并 [#27](https://github.com/openfilm/openfilm/pull/27) [#28](https://github.com/openfilm/openfilm/pull/28) [#29](https://github.com/openfilm/openfilm/pull/29) |
-| **[vllm-omni](https://github.com/vllm-project/vllm-omni)**<br><sub>vllm-project · ★ 8.4k</sub> | 优化昇腾跨芯片权重预取、扩散模型输出传输和批量文本预编码 | 待合并 [#12454](https://github.com/vllm-project/vllm-omni/pull/12454) [#12455](https://github.com/vllm-project/vllm-omni/pull/12455) [#12456](https://github.com/vllm-project/vllm-omni/pull/12456) |
-| **[FlashRAG](https://github.com/RUC-NLPIR/FlashRAG)**<br><sub>RUC-NLPIR · ★ 3.6k</sub> | 空检索按零分处理，避免评测中断，补充 4 项回归测试 | 已合并 [#257](https://github.com/RUC-NLPIR/FlashRAG/pull/257) |
-| **[a7c2-tools](https://github.com/QAQLeonard/a7c2-tools)**<br><sub>QAQLeonard · ★ 1.5k</sub> | 相机校准文件内容变化后，离线转换工具不再复用旧缓存 | 已合并 [#35](https://github.com/QAQLeonard/a7c2-tools/pull/35) |
-| **[baocode](https://github.com/baocode-dev/baocode)**<br><sub>baocode-dev · ★ 1.1k</sub> | 修复 Claude Code 启动期间点击「立即发送」无效的问题 | 已合并 [#437](https://github.com/baocode-dev/baocode/pull/437) |
+| 上游仓库 | 我的改动与 PR |
+| --- | --- |
+| **[WeKnora](https://github.com/Tencent/WeKnora)**<br><sub>Tencent ★ 39.7k</sub> | 即使服务器省略 SSE 事件名，流式客户端也能收到消息和错误提示。已合并 [#4956](https://github.com/Tencent/WeKnora/pull/4956) |
+| **[openfilm](https://github.com/openfilm/openfilm)**<br><sub>openfilm ★ 10.9k</sub> | 修正 WAV 配音时长，避免同名素材覆盖，支持离线保存链接目录。已合并 [#27](https://github.com/openfilm/openfilm/pull/27) [#28](https://github.com/openfilm/openfilm/pull/28) [#29](https://github.com/openfilm/openfilm/pull/29) |
+| **[vllm-omni](https://github.com/vllm-project/vllm-omni)**<br><sub>vllm-project ★ 8.4k</sub> | 优化昇腾跨芯片权重预取、扩散输出传输和批量文本预编码。待合并 [#12454](https://github.com/vllm-project/vllm-omni/pull/12454) [#12455](https://github.com/vllm-project/vllm-omni/pull/12455) [#12456](https://github.com/vllm-project/vllm-omni/pull/12456) |
+| **[FlashRAG](https://github.com/RUC-NLPIR/FlashRAG)**<br><sub>RUC-NLPIR ★ 3.6k</sub> | 空检索时将精度记为零，避免整批评测中断，并补充四项回归测试。已合并 [#257](https://github.com/RUC-NLPIR/FlashRAG/pull/257) |
+| **[a7c2-tools](https://github.com/QAQLeonard/a7c2-tools)**<br><sub>QAQLeonard ★ 1.5k</sub> | 替换同名相机校准文件后，离线转换工具不再复用旧缓存。已合并 [#35](https://github.com/QAQLeonard/a7c2-tools/pull/35) |
+| **[baocode](https://github.com/baocode-dev/baocode)**<br><sub>baocode-dev ★ 1.1k</sub> | 在 Claude Code 启动时点击「立即发送」，消息会在进程就绪后发出。已合并 [#437](https://github.com/baocode-dev/baocode/pull/437) |
 
 <sub>★ 为上游仓库的 Star 数，统计于 2026 年 12 月 19 日。</sub>
 
