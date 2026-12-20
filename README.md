@@ -15,9 +15,9 @@
 
 <img align="right" width="76" src="./assets/bear.png" alt="athebear" />
 
-嗨，我是 **熊昕然（Xinran Xiong）**，也叫 **athebear**，在北京航空航天大学读书，平时喜欢摄影。
+嗨，我是 **熊昕然（Xinran Xiong）**，也叫 **athebear**。我研究多模态推理，平时喜欢摄影。
 
-我研究多模态推理，最近和 [wu-jintao](https://github.com/wu-jintao) 一起在昇腾 A3 上优化 [MiniMax-H3 的 4K 图像生成](https://github.com/wu-jintao/MiniMax-H3-Ascend-Optimization)。我把排队的提示词[合成一批送进编码器](https://github.com/vllm-project/vllm-omni/pull/12456)，编码 5 条提示词的时间从 **413 毫秒降到了 125 毫秒**。
+最近我和 [wu-jintao](https://github.com/wu-jintao) 一起在昇腾 A3 上优化 [MiniMax-H3 的 4K 图像生成](https://github.com/wu-jintao/MiniMax-H3-Ascend-Optimization)。我把排队的提示词[合成一批送进编码器](https://github.com/vllm-project/vllm-omni/pull/12456)，编码 5 条提示词的时间从 **413 毫秒降到了 125 毫秒**。
 
 <table>
 <tr>
